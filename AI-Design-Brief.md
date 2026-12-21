@@ -1,5 +1,3 @@
-# AI Design Brief
-
 Use the codex to specify how a site supports a job. Give the assistant the Markdown codex, one exported plan and a description of the routes that exist today. A plan includes scenario content for every role. Remove real or confidential information before sharing anything.
 
 ## Prepare the assignment
@@ -25,4 +23,4 @@ In Studio, choose a case and switch on one condition. Under **Files**, export **
 | What can continue after D13 reopens? | D14 keeps its accepted packing evidence. D16 still needs the renewed inspection. |
 | What cannot be inferred from the graph? | Whether the evidence is truthful, how much time the change saves or whether the role has authority in the real organization. |
 
-For review criteria, see [Validation and field testing](Validation-and-Field-Testing.md).
+For review criteria, see [[Validation and field testing|Validation-and-Field-Testing]].

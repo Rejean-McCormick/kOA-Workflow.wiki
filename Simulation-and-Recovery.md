@@ -1,6 +1,4 @@
-# Simulation and Recovery
-
-What happens to a signed shipment if someone spots a problem in the repair photos? Use the run from [Getting Started](Getting-Started.md) with D16 accepted and D17 still ready.
+What happens to a signed shipment if someone spots a problem in the repair photos? Use the run from [[Getting Started|Getting-Started]] with D16 accepted and D17 still ready.
 
 ## Reopen the repair
 
@@ -33,4 +31,4 @@ Choose **Return to Studio**. On D13, select **Record evidence** and describe how
 
 For a group exercise, open **History → Stress tests**. Ask the team what should happen if tables 16 and 17 trade rooms while both counts stay correct. Expand the prompt to compare answers. These prompts leave the run unchanged.
 
-[Building a Workflow](Building-a-Workflow.md) · [Home](Home.md)
+[[Building a Workflow|Building-a-Workflow]] · [[Home|Home]]

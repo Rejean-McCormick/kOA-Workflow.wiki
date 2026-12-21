@@ -1,5 +1,3 @@
-# Building a Workflow
-
 Use a reference case to test a small change, or create a custom workflow when you need different owners and dependencies. Save the current session under **Files** before experimenting. The browser keeps one slot per reference case and one shared slot for custom work.
 
 ## Add a checkpoint to a reference case
@@ -33,4 +31,4 @@ For L03, clear L02 and select L01. For L04, select both room bookings and **Requ
 
 Use **Edit workflow** to revise a custom run. Changing its title, starting condition or finish condition resets all current decisions. A step edit preserves evidence on unchanged independent branches.
 
-[Getting Started](Getting-Started.md) · [Simulation and Recovery](Simulation-and-Recovery.md) · [Home](Home.md)
+[[Getting Started|Getting-Started]] · [[Simulation and Recovery|Simulation-and-Recovery]] · [[Home|Home]]

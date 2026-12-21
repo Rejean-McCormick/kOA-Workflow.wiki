@@ -1,5 +1,3 @@
-# Mosaic Integration
-
 Studio can open a Mosaic workshop, stage or decision from a URL fragment. The repository includes a link index and an offline simulator. **Connecting a live Mosaic page, exchanging status and assigning real work are still pending.**
 
 ## Find the shared stage
@@ -46,4 +44,4 @@ The plan command prints a separate design. To reproduce it in Studio, enable **T
 - For a future graph view, read `steps` and `edges` from an exported `koa.plan/1.0`. A saved `koa.workflow/1.0` session carries rehearsal history.
 - Before any real handoff, define who can assign work, how the recipient acknowledges it and what the audience may see. Opening a link changes no decision status.
 
-[Case library](Case-Library.md) · [Designing workstations](Designing-Workstations.md) · [Home](Home.md)
+[[Case library|Case-Library]] · [[Designing workstations|Designing-Workstations]] · [[Home|Home]]

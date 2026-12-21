@@ -1,5 +1,3 @@
-# Validation and Field Testing
-
 Begin with one transition whose outcome a worker can verify. A passing simulation establishes that a dependency rule behaves as written. A separate field test is needed to discover whether the rule helps the team.
 
 ## Run a tabletop exercise
@@ -24,4 +22,4 @@ Document the owner, date, case type, sample size, exclusions, baseline, proposed
 
 For software checks, run `npm run check`. The engine suite covers all 448 reference combinations, includes 672 attempts to proceed before a join was complete and checks 410 targeted reopenings. The 56 stress prompts are facilitator exercises and require separate review.
 
-Return to [Designing workstations](Designing-Workstations.md) or [Home](Home.md).
+Return to [[Designing workstations|Designing-Workstations]] or [[Home|Home]].

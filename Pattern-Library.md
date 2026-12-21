@@ -1,5 +1,3 @@
-# Pattern Library
-
 Choose a pattern by the fact the next person needs. A request to transfer a file, a receipt and an accepted shift each leave different evidence.
 
 ## How the library fits together
@@ -31,4 +29,4 @@ Open **Library** and search for `M25`. Read the entry condition, action, evidenc
 
 To add it to a case, select **Use in current workflow**, choose a target and adapt the suggested text. Specify the recipient and the minimum visible information. Review the graph for unnecessary waits. A valid link establishes a dependency. People must still judge whether the supplied evidence satisfies the next action.
 
-See [Building a workflow](Building-a-Workflow.md) and [Designing workstations](Designing-Workstations.md).
+See [[Building a workflow|Building-a-Workflow]] and [[Designing workstations|Designing-Workstations]].

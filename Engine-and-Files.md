@@ -1,5 +1,3 @@
-# Engine and Files
-
 The engine in `src/engine.js` runs in the browser and Node.js. It consumes the catalog assembled by `src/data.js`. The engine itself has no storage or network layer.
 
 ## How readiness is calculated
@@ -30,4 +28,4 @@ A session depends on its case and library version. Retain the matching project r
 
 After accepting the furniture shipment at D16, reopen D13. The system clears D13, D15 and D16. It would also clear D17 and D18 if already accepted. D10 and D14 have no dependency on D13 and retain their evidence.
 
-See [Simulation and recovery](Simulation-and-Recovery.md) for the exercise and [Command line](Command-Line.md) for automated replay.
+See [[Simulation and recovery|Simulation-and-Recovery]] for the exercise and [[Command line|Command-Line]] for automated replay.

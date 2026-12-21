@@ -1,5 +1,3 @@
-# Designing Workstations
-
 Start with a question someone needs to answer at work. In **Table 17 waits its turn**, Rémi has 23 tables packed and the truck is at the dock. What would let him release order B24?
 
 Choose **Layout** and select Rémi under **Work by role**. Expand an item under **What must travel with the work** to see the origin, destination, required evidence and audience boundary. Use these fields to sketch a site around the order.
@@ -39,4 +37,4 @@ Use the shift change at D08 and D09 for a field test. Start Éloi and Maude on t
 
 **Read the counters carefully.** With only **The camera is on loan** enabled in an otherwise unchanged pilot, **Layout** shows 18 → 19 steps and 17 → 17 handoffs. Maude performs the added check herself. A route change compares written station paths. Only an observed trial can tell you how much time a change saves.
 
-[Case library](Case-Library.md) · [Mosaic integration](Mosaic-Integration.md) · [Home](Home.md)
+[[Case library|Case-Library]] · [[Mosaic integration|Mosaic-Integration]] · [[Home|Home]]

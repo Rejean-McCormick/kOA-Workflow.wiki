@@ -1,6 +1,31 @@
-# Case Library
+Choose a rehearsal by the decision you want someone to practise. The **100 roles** directory offers short workflows with five to seven steps and one optional interruption each. **14 workshops** opens the longer stories.
 
-Choose a rehearsal by the decision you want someone to practise. The first 13 cases come from Koali Scenario Mosaic. The furniture pilot adds an independent manufacturing example.
+## Find a role
+
+Search by ID, role, application or pattern. Choose **Index français** for French role names and mission summaries. The steps and evidence remain in English. **Brief** shows the finish condition, handoffs and recovery. Choose **Open** to work through the case or **Rehearse the interruption** to add its **R1** checkpoint.
+
+Choose **12 to try first** for this shortlist. [[Getting started|Getting-Started]] walks through W031.
+
+| ID | Lead role | What changes with R1? |
+| --- | --- | --- |
+| W002 | Parent or guardian | The family link opens a blank page. |
+| W007 | Patient | A phone still plays the old shuttle recording. |
+| W011 | Primary school pupil, age 8 | The bakery counter hides the new path. |
+| W015 | Primary school teacher | A roll sits on the line between two bags. |
+| W021 | Registered nurse | The bookmark opens yesterday’s shift. |
+| W022 | Family physician | The booking desk has moved. |
+| W031 | Cabinet minister | A homepage tile promises service outside the two approved regions. |
+| W039 | Lawyer | A private comment appears on the printed letter. |
+| W043 | Cashier | Two notebook editions share a cover. |
+| W057 | Union steward | A date could identify a member. |
+| W062 | Construction foreperson | The relief lead is called away. |
+| W071 | Truck driver | The mobile copy still directs the truck to Dock 2. |
+
+The printable collection is `kOA-Workflow-100.pdf` at the project root. Read `docs/roles.md` for selection criteria. Use **Koali links** to find related roles, then open **Brief → Related workshop roles** and select a decision ID to visit the original workshop. The mapping in `docs/koali-roles.md` distinguishes a shared role from a related function.
+
+## Choose a longer workshop
+
+The first 13 workshops come from Koali Scenario Mosaic. The furniture pilot adds an independent manufacturing example.
 
 In **Studio**, choose **Switch workflow**, open **Read brief** and turn on the listed rule under **Constraints**. Each row pairs an added checkpoint with the original decision that waits for it. You can inspect either step immediately. To act, follow **Requires** until you reach a ready step. Use fictional evidence throughout.
 
@@ -35,4 +60,4 @@ In **Studio**, choose **Switch workflow**, open **Read brief** and turn on the l
 
 For a second round, open **History** and pick one of the four **Stress tests**. These are discussion prompts. To test the effect on recorded work, reopen an accepted decision in Studio and compare the affected steps with your prediction.
 
-[Designing workstations](Designing-Workstations.md) · [Mosaic integration](Mosaic-Integration.md) · [Home](Home.md)
+[[Designing workstations|Designing-Workstations]] · [[Mosaic integration|Mosaic-Integration]] · [[Home|Home]]
