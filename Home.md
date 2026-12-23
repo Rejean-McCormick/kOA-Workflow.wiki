@@ -1,3 +1,9 @@
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The 21 December owner reconciliation and the current manifest identify 1.2.1; the existing wiki already references this version in its footer.
+>
+> **Version/scope: ** 1.2.1 (consolidated local snapshot). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 **Where should the next person land when a piece of work changes hands?**
 
 kOA-Workflow brings together the *Workflow Codex* field guide and the offline Workflow Studio simulator. Follow one work item through a set of applications. Decide who can move it, what travels with it and how someone resumes after an interruption.

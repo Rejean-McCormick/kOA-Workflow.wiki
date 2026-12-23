@@ -1,3 +1,7 @@
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The package declares 100 workflows in ten sectors, 14 workshops and 60 reusable patterns with bilingual role discovery and offline export. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 Begin with one transition whose outcome a worker can verify. A passing simulation establishes that a dependency rule behaves as written. A separate field test is needed to discover whether the rule helps the team.
 
 ## Run a tabletop exercise

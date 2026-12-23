@@ -1,3 +1,7 @@
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The owner documentation reconciles 1.2.0 development with supplied snapshots and preserves shared 1.1.0-baseline pages and two owner Windows utilities. PDF/image resources omitted by snapshot tooling are not assumed deleted. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 Try a short role workflow or a longer workshop. Both exercises let you inspect a decision before you have the evidence to complete it.
 
 ## Open the studio
